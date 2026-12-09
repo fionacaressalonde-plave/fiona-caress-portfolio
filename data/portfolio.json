@@ -1,0 +1,107 @@
+{
+  "personalInfo": {
+    "name": "Fiona Caress Alonde",
+    "displayName": "Fiona",
+    "role": "BS Information Technology Student",
+    "section": "IT 110 - FVGW1",
+    "school": "Caraga State University",
+    "tagline": "Creating, exploring, and bringing ideas to life.",
+    "profileImage": "images/mascot.png",
+    "heroImage": "images/mascot.png",
+    "about": "Hello! I'm Fiona Caress Alonde, a Bachelor of Science in Information Technology student at Caraga State University. I enjoy exploring creativity and technology, especially drawing digital illustrations and cooking. I'm passionate about learning new things, developing my skills, and turning ideas into meaningful projects.",
+    "interests": [
+      "Digital Illustration",
+      "Cooking",
+      "Technology",
+      "Creative Projects"
+    ],
+    "goals": "To continuously improve my technical and creative skills and become a knowledgeable and creative IT professional.",
+    "ctaText": "Explore My Work"
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/fionacaressalonde-plave"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/marsh_meis"
+    },
+    {
+      "name": "VGen",
+      "url": "https://vgen.co/meis_marsh"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Creative Arts",
+      "icon": "✎",
+      "items": ["Digital Illustration"]
+    },
+    {
+      "category": "Culinary Interests",
+      "icon": "♡",
+      "items": ["Cooking"]
+    },
+    {
+      "category": "Web Development",
+      "icon": "⌘",
+      "items": ["Nuxt.js"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "year": "Currently Enrolled",
+      "description": "Pursuing a degree in Information Technology."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Portfolio Using Nuxt.js",
+      "description": "A personal portfolio website created using Nuxt.js to showcase projects, skills, and personal information.",
+      "image": "images/project1.jpg",
+      "technologies": ["Nuxt.js"],
+      "link": ""
+    }
+  ],
+
+  "artworks": [
+        {
+            "title": "Artwork 01",
+            "description": "Digital illustration",
+            "image": "images/Artwork 01.jpg"
+        },
+        {
+            "title": "Artwork 02",
+            "description": "Digital illustration",
+            "image": "images/Artwork 02.jpg"
+        },
+        {
+            "title": "Artwork 03",
+            "description": "Digital illustration",
+            "image": "images/Artwork 03.jpg"
+        },
+        {
+            "title": "Artwork 04",
+            "description": "Digital illustration",
+            "image": "images/Artwork 04.jpg"
+        },
+        {
+            "title": "Artwork 05",
+            "description": "Digital illustration",
+            "image": "images/Artwork 05.jpg"
+        },
+        {
+            "title": "Artwork 06",
+            "description": "Digital illustration",
+            "image": "images/Artwork 06.jpg"
+        }
+    ],
+    
+  "footer": {
+    "copyright": "Fiona Caress Alonde. All rights reserved.",
+    "message": "Designed with creativity and a little bit of love. ♡"
+  }
+}
