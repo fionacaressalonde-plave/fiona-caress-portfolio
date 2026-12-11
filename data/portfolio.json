@@ -5,19 +5,21 @@
     "role": "BS Information Technology Student",
     "section": "IT 110 - FVGW1",
     "school": "Caraga State University",
-    "tagline": "Creating, exploring, and bringing ideas to life.",
-    "profileImage": "images/mascot.png",
-    "heroImage": "images/mascot.png",
-    "about": "Hello! I'm Fiona Caress Alonde, a Bachelor of Science in Information Technology student at Caraga State University. I enjoy exploring creativity and technology, especially drawing digital illustrations and cooking. I'm passionate about learning new things, developing my skills, and turning ideas into meaningful projects.",
+    "tagline": "Forced to code, born to draw",
+    "profileImage": "images/profile.jpg",
+    "heroImage": "images/profile.jpg",
+    "about": "Hello, this is Fiona! I'm currently a 3rd-year student studying under Information Technology at Caraga State University. Unfortunately, I didn't get the chance to study under Fine arts so, I take every chance I have to improve my drawing skills.",
     "interests": [
-      "Digital Illustration",
+      "Digital Drawing",
       "Cooking",
-      "Technology",
-      "Creative Projects"
+      "Making Designs",
+      "Plave",
+      "Chiikawa"
     ],
-    "goals": "To continuously improve my technical and creative skills and become a knowledgeable and creative IT professional.",
+    "goals": "To continuously improve my drawing skills that I can keep my head held high when showcasing my artworks. To get insanely good at drawing my present-self would find it hard to believe.",
     "ctaText": "Explore My Work"
   },
+
   "socialLinks": [
     {
       "name": "GitHub",
@@ -32,76 +34,92 @@
       "url": "https://vgen.co/meis_marsh"
     }
   ],
+
   "skills": [
     {
-      "category": "Creative Arts",
+      "category": "Visual Arts",
       "icon": "✎",
-      "items": ["Digital Illustration"]
+      "items": ["Digital Illustration", "Painting", "Watercolor", "Portrait"]
     },
     {
-      "category": "Culinary Interests",
+      "category": "Frontend Development",
       "icon": "♡",
-      "items": ["Cooking"]
+      "items": ["Nuxt.js", "Tailwind CSS", "HTML", "CSS"]
     },
     {
-      "category": "Web Development",
+      "category": "Backend Development",
       "icon": "⌘",
-      "items": ["Nuxt.js"]
+      "items": ["Node.js", "MongoDB"]
     }
   ],
+
   "education": [
     {
       "institution": "Caraga State University",
       "program": "Bachelor of Science in Information Technology",
       "year": "Currently Enrolled",
-      "description": "Pursuing a degree in Information Technology."
+      "description": "The College of Computing and Information Sciences (CCIS) is steadfast in its commitment to advancing regional and national development through its core mandates of instruction, research, production, and extension."
     }
   ],
+  
   "projects": [
     {
       "title": "Personal Portfolio Using Nuxt.js",
       "description": "A personal portfolio website created using Nuxt.js to showcase projects, skills, and personal information.",
       "image": "images/project1.jpg",
-      "technologies": ["Nuxt.js"],
-      "link": ""
+      "technologies": ["Nuxt.js", "Tailwind CSS"],
+      "link": "https://github.com/fionacaressalonde-plave/ITE18_ACTIVITY-1_FRONTEND"
+    },
+    {
+      "title": "App Prototype using Figma",
+      "description": "A mobile app prototype created using Figma to visualize the user interface and user experience.",
+      "image": "images/project2.jpg",
+      "technologies": ["Figma", "UI Design"],
+      "link": "https://l1nq.com/uBuu8uR"
+    },
+    {
+      "title": "Artwork for a FanEvent",
+      "description": "Plli fan event collaboration artwork dedicated for Yejun and Hamin from, Plave.",
+      "image": "images/project3.jpg",
+      "technologies": ["Digital Art", "Illustration"],
+      "link": "https://acesse.one/Vg7P88W"
     }
   ],
 
   "artworks": [
         {
-            "title": "Artwork 01",
-            "description": "Digital illustration",
+            "title": "Custom OC",
+            "description": "Commissioned Artwork",
             "image": "images/Artwork 01.jpg"
         },
         {
-            "title": "Artwork 02",
-            "description": "Digital illustration",
+            "title": "Silverho",
+            "description": "Personal practice artwork",
             "image": "images/Artwork 02.jpg"
         },
         {
-            "title": "Artwork 03",
-            "description": "Digital illustration",
+            "title": "Noah",
+            "description": "Practice angst dark-vibe",
             "image": "images/Artwork 03.jpg"
         },
         {
-            "title": "Artwork 04",
-            "description": "Digital illustration",
+            "title": "Noir",
+            "description": "Commissioned Artwork",
             "image": "images/Artwork 04.jpg"
         },
         {
-            "title": "Artwork 05",
-            "description": "Digital illustration",
+            "title": "An OC",
+            "description": "Commissioned Artwork",
             "image": "images/Artwork 05.jpg"
         },
         {
-            "title": "Artwork 06",
-            "description": "Digital illustration",
+            "title": "Sunoo",
+            "description": "Commissioned Artwork",
             "image": "images/Artwork 06.jpg"
         }
     ],
     
   "footer": {
-    "copyright": "Fiona Caress Alonde. All rights reserved.",
-    "message": "Designed with creativity and a little bit of love. ♡"
+    "copyright": "Fiona Caress Alonde. All rights reserved."
   }
 }

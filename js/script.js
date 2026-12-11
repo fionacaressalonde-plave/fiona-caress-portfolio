@@ -1,4 +1,3 @@
-
 /* ==========================================
    FIONA CARESS ALONDE
    PERSONAL PORTFOLIO WEBSITE
@@ -154,7 +153,7 @@ function renderHero(info) {
     const heading = createElement(
         "h1",
         "",
-        `Hello, I'm ${info.name}.`
+        `${info.name}`
     );
 
     heading.id = "hero-title";
@@ -201,10 +200,10 @@ function renderHero(info) {
         decoration
     );
 
-    // Large illustrated mascot
+    // Profile picture (uses heroImage from portfolio.json)
     const mascot = createImage(
-        "images/mascot.png",
-        "Fiona's illustrated mascot",
+        info.heroImage || info.profileImage || "images/profile.jpg",
+        "Fiona's profile picture",
         "mascot-image"
     );
 
@@ -744,10 +743,21 @@ function renderContact(info, socialLinks) {
 
     contactContainer.replaceChildren();
 
+    // Your email address.
+    // (Optional: add  "email": "..."  to personalInfo in portfolio.json
+    //  and it will be used instead of this fallback.)
+    const email = info.email || "fionacaress.alonde@carsu.edu.ph";
+
     const message = createElement(
         "p",
         "contact-message",
-        "Let's connect and share creative ideas! ♡"
+        "Let's connect! ♡"
+    );
+
+    const emailMessage = createElement(
+        "p",
+        "contact-message",
+        "Message me in my email address: " + email
     );
 
     const linksContainer = createElement(
@@ -775,20 +785,9 @@ function renderContact(info, socialLinks) {
 
     contactContainer.append(
         message,
+        emailMessage,
         linksContainer
     );
-
-    if (info.email) {
-
-        const email = createElement(
-            "p",
-            "contact-email",
-            `Email: ${info.email}`
-        );
-
-        contactContainer.appendChild(email);
-
-    }
 
 }
 
@@ -809,7 +808,7 @@ function renderFooter(footer, info) {
     const message = createElement(
         "p",
         "footer-message",
-        footer?.message || "Made with love and creativity ♡"
+        footer?.message
     );
 
     footerContent.replaceChildren(
